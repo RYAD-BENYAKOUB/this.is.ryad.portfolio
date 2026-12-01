@@ -37,6 +37,10 @@
 
   // Custom descriptions to override GitHub API
   const CUSTOM_DESCRIPTIONS = {
+    'R-X-I': 'A collaborative portfolio showcasing the profiles, skills, and selected projects of two independent digital professionals, Ryad and Imad.',
+    'r-x-i': 'A collaborative portfolio showcasing the profiles, skills, and selected projects of two independent digital professionals, Ryad and Imad.',
+    'ReviewMind': 'An AI-powered hotel review sentiment analysis platform that classifies customer feedback into positive, negative, and neutral categories using Natural Language Processing and Machine Learning.',
+    'reviewmind': 'An AI-powered hotel review sentiment analysis platform that classifies customer feedback into positive, negative, and neutral categories using Natural Language Processing and Machine Learning.',
     'DAWN-SEA-IA-': 'Recommendation engine using AI (Multi-Agent System and RAG) for the DAWN&SEA v2 project.',
     'DAWN-SEA-IA': 'Recommendation engine using AI (Multi-Agent System and RAG) for the DAWN&SEA v2 project.',
     'DAWN-SEA-V2': 'Version 2 of the existing DAWN&SEA website for tourism recommendation in Algeria.',
@@ -75,8 +79,7 @@
   // ══════════════════════════════════════════
   function initTheme() {
     const saved = localStorage.getItem('theme');
-    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-    const isDark = saved ? saved === 'dark' : prefersDark;
+    const isDark = saved ? saved === 'dark' : true;
 
     document.documentElement.classList.toggle('light', !isDark);
     document.documentElement.classList.toggle('dark', isDark);

@@ -45,8 +45,8 @@ portfolio/
 ├── package.json                # Minimal deps (resend for serverless function)
 ├── vercel.json                 # Vercel routing config
 ├── IMG/
-│   ├── IMG-20250103-WA0021.jpg # Profile photo
-│   ├── mylogo.png              # Logo
+│   ├── ryad.webp               # Personal portrait
+│   ├── my-logo.jpeg            # Personal brand logo
 │   └── ...
 ├── api/
 │   └── notify.js               # Vercel serverless function — email notifications
