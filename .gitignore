@@ -1,1 +1,11 @@
 node_modules/
+.env
+.env.*
+*.log
+recording*.mp4
+.gemini/
+brain/
+THIS-IS-RYAD-Brand-Identity/
+graphify-out/
+.DS_Store
+Thumbs.db
