@@ -1,0 +1,19 @@
+{
+  "name": "this is ryad \u2014 Between Code and Wisdom",
+  "short_name": "this is ryad",
+  "icons": [
+    {
+      "src": "favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#141413",
+  "background_color": "#141413",
+  "display": "standalone"
+}

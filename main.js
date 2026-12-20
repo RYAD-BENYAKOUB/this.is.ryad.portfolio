@@ -77,18 +77,27 @@
   // ══════════════════════════════════════════
   // DARK / LIGHT MODE
   // ══════════════════════════════════════════
+  function syncThemeColor(isDark) {
+    const meta = document.getElementById('theme-color-meta');
+    if (meta) {
+      meta.setAttribute('content', isDark ? '#141413' : '#F4EFE6');
+    }
+  }
+
   function initTheme() {
     const saved = localStorage.getItem('theme');
     const isDark = saved ? saved === 'dark' : true;
 
     document.documentElement.classList.toggle('light', !isDark);
     document.documentElement.classList.toggle('dark', isDark);
+    syncThemeColor(isDark);
   }
 
   function toggleTheme() {
     const isLight = document.documentElement.classList.toggle('light');
     document.documentElement.classList.toggle('dark', !isLight);
     localStorage.setItem('theme', isLight ? 'light' : 'dark');
+    syncThemeColor(!isLight);
   }
 
   // ══════════════════════════════════════════
