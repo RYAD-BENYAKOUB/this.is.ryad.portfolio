@@ -4,29 +4,48 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mohammed Ryad Benyakoub — Full-Stack Developer</title>
+  <title>this is ryad — Between Code &amp; Wisdom | Mohammed Ryad Benyakoub</title>
   <meta name="description"
-    content="Personal portfolio of Mohammed Ryad Benyakoub — Full-Stack Developer based in Oran, Algeria. Specializing in modern web applications, Laravel backend systems, database engineering, and deployment workflows." />
+    content="this is ryad (هذا رياض) — Personal portfolio of Mohammed Ryad Benyakoub, Full-Stack Developer based in Oran, Algeria. Specializing in modern web applications, Laravel backend systems, database engineering, and AI workflows." />
   <meta name="author" content="Mohammed Ryad Benyakoub" />
   <meta name="keywords"
-    content="Mohammed Ryad Benyakoub, Full-Stack Developer, Laravel, Next.js, React, Portfolio, Oran, Algeria, USTOMB, GDG" />
+    content="this is ryad, هذا رياض, Mohammed Ryad Benyakoub, Full-Stack Developer, Laravel, Next.js, React, Portfolio, Oran, Algeria, USTOMB, GDG" />
+  <meta name="theme-color" content="#141413" id="theme-color-meta" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Mohammed Ryad Benyakoub — Full-Stack Developer" />
+  <meta property="og:site_name" content="this is ryad" />
+  <meta property="og:title" content="this is ryad — Between Code &amp; Wisdom" />
   <meta property="og:description"
-    content="Full-Stack Developer specializing in modern web applications, Laravel, database engineering, and deployment workflows." />
+    content="Mohammed Ryad Benyakoub — Full-Stack Developer based in Oran, Algeria. Between code and timeless wisdom." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="IMG/my-logo.jpeg" />
+  <meta property="og:image" content="assets/brand/og-share-card.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="this is ryad — Between Code &amp; Wisdom (هذا رياض — بين الكود والحكمة)" />
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/jpeg" href="IMG/my-logo.jpeg" />
-  <link rel="apple-touch-icon" href="IMG/my-logo.jpeg" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="this is ryad — Between Code &amp; Wisdom" />
+  <meta name="twitter:description"
+    content="Mohammed Ryad Benyakoub — Full-Stack Developer based in Oran, Algeria. Between code and timeless wisdom." />
+  <meta name="twitter:image" content="assets/brand/og-share-card.png" />
+  <meta name="twitter:image:alt" content="this is ryad — Between Code &amp; Wisdom" />
 
-  <!-- Google Fonts: Playfair Display, Inter, JetBrains Mono -->
+  <!-- Favicons (this is ryad) -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicons/favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="assets/favicons/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicons/favicon-16x16.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicons/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/favicons/favicon-48x48.png" />
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicons/favicon-64x64.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicons/favicon-180x180-apple-touch-icon.png" />
+  <link rel="manifest" href="assets/favicons/site.webmanifest" />
+
+  <!-- Google Fonts: Latin (Tenor Sans, Plus Jakarta Sans, JetBrains Mono) + Arabic (Reem Kufi, IBM Plex Sans Arabic, Amiri) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Reem+Kufi:wght@500&family=Tenor+Sans&display=swap"
     rel="stylesheet" />
 
   <link rel="stylesheet" href="style.css" />
@@ -40,18 +59,21 @@
   <!-- ═══════════════════════════════════════════ -->
   <nav id="navbar" class="nav" role="navigation" aria-label="Main navigation">
     <div class="container nav-inner">
-      <a href="#hero" class="brand-link" aria-label="Mohammed Ryad Benyakoub — Home">
+      <a href="#hero" class="brand-link" aria-label="this is ryad — Home">
         <img
-          src="IMG/my-logo.jpeg"
-          alt="This Is Ryad personal logo"
-          class="brand-logo"
-          width="1254"
-          height="1254"
+          src="assets/brand/tir-primary-horizontal-gold-ivory.svg"
+          alt="this is ryad logo"
+          class="brand-logo brand-logo--dark"
+          width="1600"
+          height="400"
         />
-        <span class="brand-wordmark">
-          <span class="brand-handle"><span>this</span>.is.ryad</span>
-          <span class="brand-sub">Full-Stack Developer</span>
-        </span>
+        <img
+          src="assets/brand/tir-primary-horizontal-burnished-charcoal.svg"
+          alt="this is ryad logo"
+          class="brand-logo brand-logo--light"
+          width="1600"
+          height="400"
+        />
       </a>
 
       <!-- Desktop Navigation -->
@@ -60,22 +82,32 @@
         <a href="#skills" class="nav-link" data-section="skills">Skills</a>
         <a href="#projects" class="nav-link" data-section="projects">Projects</a>
         <a href="#education" class="nav-link" data-section="education">Education</a>
-        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        <a href="#contact" class="nav-link nav-link--cta" data-section="contact">Contact</a>
         <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode" type="button">
-          <span class="theme-toggle-icon moon" aria-hidden="true">🌙</span>
-          <span class="theme-toggle-icon sun" aria-hidden="true">☀️</span>
+          <svg class="theme-icon theme-icon--moon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+          </svg>
+          <svg class="theme-icon theme-icon--sun" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" stroke-width="1.8" />
+            <path stroke-linecap="round" stroke-width="1.8" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41" />
+          </svg>
         </button>
       </div>
 
       <!-- Mobile Controls -->
       <div class="nav-mobile-controls">
         <button id="theme-toggle-mobile" class="theme-toggle" aria-label="Toggle dark/light mode" type="button">
-          <span class="theme-toggle-icon moon" aria-hidden="true">🌙</span>
-          <span class="theme-toggle-icon sun" aria-hidden="true">☀️</span>
+          <svg class="theme-icon theme-icon--moon" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+          </svg>
+          <svg class="theme-icon theme-icon--sun" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" stroke-width="1.8" />
+            <path stroke-linecap="round" stroke-width="1.8" d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41" />
+          </svg>
         </button>
         <button id="menu-toggle" class="menu-toggle-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" type="button">
           <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
         </button>
       </div>
@@ -96,24 +128,27 @@
     <!-- 2. HERO SECTION                             -->
     <!-- ═══════════════════════════════════════════ -->
     <section id="hero" class="hero">
-      <div class="hero-glow hero-glow--primary" aria-hidden="true"></div>
-      <div class="hero-glow hero-glow--secondary" aria-hidden="true"></div>
+      <!-- Subtle Riad Courtyard symbol watermark -->
+      <div class="hero-watermark" aria-hidden="true">
+        <img src="assets/brand/tir-symbol-gold.svg" alt="" class="watermark-img watermark-img--dark" width="100" height="100" />
+        <img src="assets/brand/tir-symbol-burnished-gold.svg" alt="" class="watermark-img watermark-img--light" width="100" height="100" />
+      </div>
 
       <div class="container">
         <div class="hero-grid">
           <!-- Left Column: Editorial Presentation -->
           <div class="animate-fade-up">
-            <div class="hero-badge-row">
-              <span class="identity-pill">
-                <span class="pulse-dot" aria-hidden="true"></span>
-                Mohammed Ryad Benyakoub
-              </span>
-              <span class="hero-role-tag">Full-Stack Developer</span>
+            <div class="hero-eyebrow-row">
+              <span class="hero-eyebrow">Mohammed Ryad Benyakoub · Oran, DZ</span>
             </div>
 
             <h1 class="hero-headline">
-              Building digital experiences, <span class="editorial-italic">one idea</span> at a time.
+              Between code<br />and timeless wisdom.
             </h1>
+
+            <p class="hero-arabic" dir="rtl" lang="ar">
+              بين الكود والحكمة — نبني، نتعلّم، ونتقدّم
+            </p>
 
             <p class="hero-lead">
               I am a <strong>Full-Stack Developer</strong> based in Oran, Algeria, focused on modern web applications,
@@ -123,15 +158,15 @@
 
             <div class="hero-actions">
               <a href="#projects" class="btn btn-primary">
-                <span>Explore My Work</span>
-                <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                <span>Explore Work</span>
+                <svg width="15" height="15" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 9l-7 7-7-7" />
                 </svg>
               </a>
-              <a href="#contact" class="btn btn-ghost">
+              <a href="#contact" class="btn btn-outline">
                 <span>Contact Me</span>
-                <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M17 7H8M17 7v9" />
+                <svg width="15" height="15" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M7 17L17 7M17 7H8M17 7v9" />
                 </svg>
               </a>
             </div>
@@ -158,7 +193,6 @@
 
           <!-- Right Column: Personal Portrait -->
           <div class="portrait-wrapper animate-fade-up animate-fade-up-delay-1">
-            <div class="portrait-halo" aria-hidden="true"></div>
             <div class="portrait-card">
               <img
                 src="IMG/ryad.webp"
@@ -172,7 +206,7 @@
               <div class="portrait-scrim" aria-hidden="true"></div>
               <div class="portrait-bar">
                 <div style="min-width:0;">
-                  <div class="portrait-bar-tag">Profile · Dev ID</div>
+                  <div class="portrait-bar-tag">Full-Stack Developer · @this.is.ryad</div>
                   <div class="portrait-bar-name">Mohammed Ryad Benyakoub</div>
                 </div>
                 <div class="portrait-bar-actions">
@@ -184,7 +218,7 @@
                     aria-label="GitHub profile"
                     title="GitHub"
                   >
-                    <svg width="17" height="17" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                       <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
                     </svg>
                   </a>
@@ -194,8 +228,8 @@
                     aria-label="Send email"
                     title="Email"
                   >
-                    <svg width="17" height="17" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
                         d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                     </svg>
                   </a>
@@ -234,11 +268,11 @@
             </p>
 
             <div class="tag-row">
-              <span class="tag-pill"># Web Development</span>
-              <span class="tag-pill"># Software Architecture</span>
-              <span class="tag-pill"># Artificial Intelligence</span>
-              <span class="tag-pill"># Digital Products</span>
-              <span class="tag-pill"># Database Systems</span>
+              <span class="tag-pill">Web Development</span>
+              <span class="tag-pill">Software Architecture</span>
+              <span class="tag-pill">Artificial Intelligence</span>
+              <span class="tag-pill">Digital Products</span>
+              <span class="tag-pill">Database Systems</span>
             </div>
 
             <div class="code-window" aria-label="Developer identity configuration">
@@ -252,6 +286,7 @@
                 <span class="code-status">Active Profile</span>
               </div>
               <pre><code><span class="tok-kw">const</span> <span class="tok-id">developer</span> = {
+  <span class="tok-key">brand:</span> <span class="tok-str">"this is ryad"</span>,
   <span class="tok-key">name:</span> <span class="tok-str">"Mohammed Ryad Benyakoub"</span>,
   <span class="tok-key">role:</span> <span class="tok-str">"Full-Stack Developer"</span>,
   <span class="tok-key">location:</span> <span class="tok-str">"Oran, Algeria"</span>,
@@ -286,7 +321,7 @@
               <div class="skill-card-top">
                 <div class="skill-icon-box" aria-hidden="true">
                   <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"
                       d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                   </svg>
                 </div>
@@ -316,7 +351,7 @@
               <div class="skill-card-top">
                 <div class="skill-icon-box" aria-hidden="true">
                   <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"
                       d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2" />
                   </svg>
                 </div>
@@ -346,7 +381,7 @@
               <div class="skill-card-top">
                 <div class="skill-icon-box" aria-hidden="true">
                   <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"
                       d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4" />
                   </svg>
                 </div>
@@ -376,9 +411,9 @@
               <div class="skill-card-top">
                 <div class="skill-icon-box" aria-hidden="true">
                   <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"
                       d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
                   </svg>
                 </div>
                 <span class="skill-layer">Layer 04</span>
@@ -450,7 +485,7 @@
               >
                 <span>Visit Live Platform</span>
                 <svg width="15" height="15" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
                     d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                 </svg>
               </a>
@@ -486,7 +521,7 @@
               >
                 <span>Live Demo</span>
                 <svg width="15" height="15" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
                     d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                 </svg>
               </a>
@@ -494,7 +529,7 @@
                 href="https://github.com/RYAD-BENYAKOUB/DAWN-SEA-V2"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="btn btn-subtle"
+                class="btn btn-outline btn-sm"
               >
                 <span>View Repository</span>
               </a>
@@ -514,11 +549,11 @@
             href="https://github.com/RYAD-BENYAKOUB"
             target="_blank"
             rel="noopener noreferrer"
-            class="btn btn-subtle"
+            class="btn btn-outline btn-sm"
           >
             <span>Explore GitHub</span>
             <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M17 7H8M17 7v9" />
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M7 17L17 7M17 7H8M17 7v9" />
             </svg>
           </a>
         </div>
@@ -566,7 +601,7 @@
           <button id="load-more-btn" class="load-more-btn" type="button">
             Load More Projects
             <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 9l-7 7-7-7" />
             </svg>
           </button>
         </div>
@@ -575,7 +610,7 @@
           <p style="color:var(--text-secondary);font-size:0.92rem;">
             Could not load live GitHub repositories right now. You can view them directly on my
             <a href="https://github.com/RYAD-BENYAKOUB" target="_blank" rel="noopener noreferrer"
-              style="color:var(--accent-soft);text-decoration:underline;">GitHub profile</a>.
+              style="color:var(--accent);text-decoration:underline;">GitHub profile</a>.
           </p>
         </div>
       </div>
@@ -707,7 +742,7 @@
                 <div class="channel-left">
                   <div class="channel-icon" aria-hidden="true">
                     <svg width="18" height="18" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"
                         d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                     </svg>
                   </div>
@@ -774,11 +809,11 @@
             <form id="contact-form" action="https://formspree.io/f/xdeoyzyp" method="POST">
               <div class="form-group">
                 <label for="name" class="form-label">Name</label>
-                <input type="text" id="name" name="name" class="form-input" placeholder="Your name" required />
+                <input type="text" id="name" name="name" class="form-input" placeholder="Your name" autocomplete="name" required />
               </div>
               <div class="form-group">
                 <label for="email" class="form-label">Email</label>
-                <input type="email" id="email" name="email" class="form-input" placeholder="you@example.com" required />
+                <input type="email" id="email" name="email" class="form-input" placeholder="you@example.com" autocomplete="email" required />
               </div>
               <div class="form-group">
                 <label for="message" class="form-label">Message</label>
@@ -786,7 +821,7 @@
               </div>
               <button type="submit" class="btn btn-primary" style="width:100%;">
                 <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"
                     d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                 </svg>
                 <span>Send Message</span>
@@ -806,20 +841,29 @@
     <div class="container">
       <div class="footer-top">
         <div class="footer-identity">
-          <a href="#hero" aria-label="Back to top">
+          <a href="#hero" aria-label="this is ryad — Back to top" class="footer-brand-link">
             <img
-              src="IMG/my-logo.jpeg"
-              alt="This Is Ryad personal logo"
-              class="footer-logo"
-              width="1254"
-              height="1254"
+              src="assets/brand/tir-bilingual-lockup-gold-ivory.svg"
+              alt="this is ryad | هذا رياض bilingual logo"
+              class="footer-logo footer-logo--dark"
+              width="1900"
+              height="400"
+              loading="lazy"
+            />
+            <img
+              src="assets/brand/tir-bilingual-lockup-burnished-charcoal.svg"
+              alt="this is ryad | هذا رياض bilingual logo"
+              class="footer-logo footer-logo--light"
+              width="1900"
+              height="400"
               loading="lazy"
             />
           </a>
-          <div>
-            <div class="footer-name">Mohammed Ryad Benyakoub</div>
-            <div class="footer-role">Full-Stack Developer · Oran, Algeria</div>
-          </div>
+          <p class="footer-tagline">
+            <span>Between Code &amp; Wisdom</span>
+            <span class="footer-tagline-sep" aria-hidden="true">·</span>
+            <span dir="rtl" lang="ar" class="footer-tagline-ar">بين الكود والحكمة</span>
+          </p>
         </div>
 
         <div class="footer-socials" aria-label="Social links">
@@ -831,8 +875,8 @@
       </div>
 
       <div class="footer-bottom">
-        <p>&copy; 2026 <strong>Mohammed Ryad Benyakoub</strong>. All rights reserved.</p>
-        <p>Personal Portfolio · Built with precision</p>
+        <p>&copy; 2026 <strong>this is ryad</strong> · Mohammed Ryad Benyakoub. All rights reserved.</p>
+        <p>Oran, Algeria · @this.is.ryad</p>
       </div>
     </div>
   </footer>
